@@ -1,0 +1,337 @@
+  @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Manrope:wght@200..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+}
+:root{
+--rosa: #ea99cf;
+--roxo: #c853f2;
+--amarelo: #f4e508;
+--branco: #fdf4f4;
+--degrade: linear-gradient(90deg, #f8e554 0%, #f57105 100%);
+--lilas: #6c3584;
+---degrade-rosa: linear-gradient(90deg, #f59ade 0%, #e73daf 100%);
+--yellow:#f8f669;
+}
+.fundo_inicial{
+    background: var(---degrade-rosa);
+}
+.container{
+     max-width: 1440px;
+     padding: 0 5%;
+     margin: 0 auto;
+}
+.btn-gradient{
+    color: var(--branco);
+    padding: 10px 25px;
+    margin: 0 auto;
+    border: none;
+    cursor: pointer;
+    background-image: var(--degrade);
+    border-radius: 10px;
+}
+/*Aba de navegação*/
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.logo{
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.0rem;
+    color: var(--roxo);
+}
+.ul{
+    display: flex;
+    align-items: center;
+}
+.ul li{
+    margin: 0 35px;
+    font-size: 20px;
+}
+.ul li a{
+    color: var(--branco);
+}
+/*Inicio do Main*/
+main .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 0;
+    align-items: center;
+    margin-top: 30px;
+}
+.main-text{
+    width: 70%;
+    color: white;
+}
+.main-text h1{
+    font-size: 6.0rem;
+    color: var(--branco);
+}
+
+.main-text h2{
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+    color: var(--amarelo);
+}
+.social-icons{
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    gap: 50px;
+}
+.social-icons img{
+    width: 35px;
+    height: 35px;
+}
+.main-img{
+    width: 20%;
+    display: flex;
+    justify-content: flex-end;
+}
+.main-img img{
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid white;
+}
+/*Sobre*/
+.sobre{
+    display: flex;
+    background-color: var(--yellow);
+    height: 80px;
+}
+/*Alternativo*/
+.alternativo .container{
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.card{
+
+    width: 30%;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+.alternativo .card img{
+    width: 100px;
+}
+
+.alternativo .card .titulo{
+    margin: 13px 0;
+    font-size: 30px;
+    font-weight: 600;
+    color: #231466;
+}
+.alternativo .card p{
+    margin: 13px 0;
+    font-size: 25px;
+}
+.alternativo .card:hover{
+box-shadow: 0 10px 67px;
+}
+.card p{
+    font-size: 15px;
+}
+
+.menu-icon{
+    display: none;
+    width: 4px;
+    cursor: pointer;
+}
+.mostruario{
+background-color: #e7aada;
+}
+.mostruario h2{
+    font-family: 'Dancing Script', cursive;
+    font-size: 4.0rem;
+    color:#6c3584;
+    text-align: center;
+}
+.mostruario .cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 30px;
+
+}
+
+.mostruario .cards .card-itens:hover{
+    text-align: center;
+    padding: 30 px 0;
+    border-radius: 20px;
+    box-shadow: 0px 35px 97px -15px;
+}
+
+.mostruario .cards img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;  
+    margin-bottom: 15px; 
+}
+
+.card-itens{
+    background-color: var(--yellow);
+    flex: 1 1 280px;
+    max-width: 320px;
+    padding: 12px;
+    border-radius: 20px;
+    margin: 30px;
+}
+.mostruario .cards .descricao{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin: 5px 0;
+}
+.mostruario .cards .preco{
+    text-align: center;
+    font-size: 25px;
+    margin: 5px 0;
+}
+.mostruario .cards .btn-gradient{
+    display: inline-block;
+    padding: 15px 35px;
+    color:white;
+    background: var(---degrade-rosa);
+    font-size: 20px;
+}
+/*Instagram*/
+.divulgacao .container h2{
+    margin-top: 20px;
+    font-size: 60px;
+    font-family: 'Dancing Script', cursive;
+    color:#9e157c;
+}
+.divulgacao .instagram{
+    margin: 20px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.divulgacao .instagram img{
+    width: 1000px;
+}
+.divulgacao .instagram p{
+    margin: 20px 20px;
+    font-size: 25px;
+    color: #c969bd;
+}
+.divulgacao .instagram .btn-gradient{
+    width: 200px;
+    display: inline-block;
+    padding: 15px 35px;
+    color:white;
+    background: var(---degrade-rosa);
+    font-size: 30px;
+    margin: 20px 20px;
+}
+.contato .pedido h2{
+    margin-top: 20px;
+    font-size: 40px;
+    font-family: 'Dancing Script', cursive;
+    color:#0d030a;
+    text-align: center;
+}
+.contato .pedido p{
+    margin: 20px 20px;
+    font-size: 25px;
+    color: #050004;
+    text-align: center;
+}
+.contato .pedido .container img{
+    margin: 20px auto;
+    align-items: flex-end;
+    display: block;
+}
+.contato .pedido{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contato .btn-gradient{
+    width: 200px;
+    display: inline-block;
+    padding: 15px 35px;
+    color:white;
+    background: var(---degrade-rosa);
+    font-size: 30px;
+    margin: 90px 20px;
+}
+.linha{
+    color:#df0396 ;
+}
+
+/*responsive*/
+@media (max-width: 960px){
+   .menu-icon{
+    display: block;
+    }
+
+.ul{
+    display: none;
+    position: fixed;
+    background-color: rgb(243, 208, 235);
+    top:0;
+    width: 100%;
+    height: 100%;
+    transition: 0.3s;
+    flex-direction: column;
+    justify-content: center;
+}
+.ul li{
+    font-size: 50px;
+    margin: 20px;
+}
+.ul.ativo{
+display: flex;
+}
+
+.menu-icon{
+    display: block;
+    position: relative;
+    z-index: 10;
+}
+.alternativo .container{
+   flex-direction: column;
+}
+ .card{
+    width: 100%;
+}
+.mostruario .cards{
+    flex-direction: column;
+    width: 100%;
+}
+.divulgacao .instagram{
+    flex-direction: column;
+    width: 100%;
+}
+.contato .pedido{
+    flex-direction: column;
+    width: 100%;
+}
+.main-img img{
+    flex-direction: column;
+    width: 350px;
+    height: 350px;
+}
+}
+
